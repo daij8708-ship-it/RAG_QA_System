@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+chat_history/
+md5.text
+.venv/
+.env
